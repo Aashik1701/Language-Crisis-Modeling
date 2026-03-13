@@ -1,0 +1,21 @@
+Call:
+coxph(formula = Surv(time_to_event, event) ~ log(initial_speakers) + 
+    severity_score, data = cox_df)
+
+  n= 136, number of events= 88 
+
+                          coef exp(coef) se(coef)      z             Pr(>|z|)    
+log(initial_speakers) -0.70418   0.49452  0.08591 -8.196 0.000000000000000248 ***
+severity_score         1.33644   3.80549  0.63100  2.118               0.0342 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+                      exp(coef) exp(-coef) lower .95 upper .95
+log(initial_speakers)    0.4945     2.0222    0.4179    0.5852
+severity_score           3.8055     0.2628    1.1048   13.1075
+
+Concordance= 0.886  (se = 0.025 )
+Likelihood ratio test= 101.6  on 2 df,   p=<0.0000000000000002
+Wald test            = 68.02  on 2 df,   p=0.000000000000002
+Score (logrank) test = 66.61  on 2 df,   p=0.000000000000003
+
